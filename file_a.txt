@@ -2,3 +2,4 @@
  modify file1 for 3-way merge demo
  modify this line for different content
  add new line
+no fast-forward-merge
